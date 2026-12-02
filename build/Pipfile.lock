@@ -18,20 +18,20 @@
   "default": {
     "boto3": {
       "hashes": [
-        "sha256:aff889e8ca6f6006f0b5658b712941471d21e4675d6d48421974a20a5a17a918",
-        "sha256:da4199076833547445a7181e38e833f476808142df95084b2b46c8b2a107aa66"
+        "sha256:879de3341ade5abc796bb5835130882f97a041f24f2bc4ee9bc1febd57cb2552",
+        "sha256:c3080e768d338da01228bdb937708a856a1f01d1a31d2ceaf5286a8f647e0624"
       ],
       "index": "pypi",
       "markers": "python_version >= '3.10'",
-      "version": "==1.44.9"
+      "version": "==1.44.13"
     },
     "botocore": {
       "hashes": [
-        "sha256:6fc109eefd1b02899196499d798141be6df70ca257b399741adc9975569d41b6",
-        "sha256:d9c8602d24df40e366bbe80157c6f94155c91c367eaaabeceb26d47532f6baba"
+        "sha256:a3a74e509c939c9ccb4f9f21ac6492aece27700b41ff8eff7c82f49f9f7cff11",
+        "sha256:ce4214fde5f76d3a154284cd9476c31cbaf36d744215bfde31b2b0a5fbcce385"
       ],
       "markers": "python_version >= '3.10'",
-      "version": "==1.44.10"
+      "version": "==1.44.16"
     },
     "jmespath": {
       "hashes": [
